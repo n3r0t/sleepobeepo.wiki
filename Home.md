@@ -1,1 +1,1 @@
-Welcome to the sleepobeepo wiki!
+[How to fill id.ini](https://github.com/n3r0t/sleepobeepo/wiki/How-to-fill-id.ini)
